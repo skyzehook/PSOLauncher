@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PSOLauncher/PSOLauncher.vcxproj" Id="6f313438-fafa-47ac-a3cf-f50f5c9533fe" />
+</Solution>
